@@ -74,6 +74,7 @@ Its a automatic door opening and closing  system which is controlled by bluetoot
 |4.|It is controlled remotely|
 |5.|the device is controlled remotely|
 |6.|The door is totally harmless|
+
 2.5.1 problem Definition version C
 --------------------------------------
 The aurdino's response time is quick within 1 microsecond.The system is  durable and comes with long term use and low maintainace.  Here servo or DC motor can be used as the primary actuatures. the system is  controlled remotely. The door is totally harmless as it causes minimum malfunction.
