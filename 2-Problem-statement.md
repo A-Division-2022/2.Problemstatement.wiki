@@ -83,3 +83,7 @@ The aurdino's response time is quick within 1 microsecond.The system is  durable
 --------------------------------
 Its a automatic door opening and closing  system which is controlled by bluetooth. It can be controlled by a android or iso device(mobile or tabs).The microcontroller used here is aurdino mega 2560(atmega328p) having the bluetooth compatibility version 4.0.This system can be used for both home doors and parking shutters.These are the Constrains of the following prototype. The budget of  must be around 200000 INR for original system  and INR 3,500 for prototype. The prototype should be within 4 months. The total power consumption Should  1.0200amps.power usage of Arduino mega 2560 should be  200mA atleast 5 devices must be connected at a same time.These are the following functions of this system. The aurdino's response time is quick within 1 microsecond.The system is  durable and comes with long term use and low maintainace.  Here servo or DC motor can be used as the primary actuatures. the system is  controlled remotely. The door is totally harmless as it causes minimum malfunction.
 
+
+
+
+
