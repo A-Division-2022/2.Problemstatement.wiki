@@ -40,36 +40,37 @@ The automatic door open and close system
 |1.|it should be automatic control by bluetooth|
 |2.|it has to be portable control|
 |3.|used in house door and shop shutter and parking lot|
-|4||compatibility version 4.0|
-|5.|micro controller is at mega 328p|
+|4||compatibility bluetooth  version 4.0|
+|5.|micro controller is atmega328p|
 
 2.3.1 problem Definition version A
 -----------------------------------
-
+Its a automatic door opening and closing  system which is controlled by bluetooth. It can be controlled by a android or iso device(mobile or tabs).The microcontroller used here is aurdino mega 2560(atmega328p) having the bluetooth compatibility version 4.0.This system can be used for both home doors and parking shutters.
 
 2.4 Identifying constrains
 ---------------------------
 
 |SL.NO| Constrains|
 |-----|-----------|
-|1.|budget must be around 10,000 INR for project and INR 3,500 prototype|
-|2.|prototype is completed by within 4 months|
-|3.|total power consumption is 1.0200amps|
-|4.|power usage of Arduino mega 2560 is 200mA|
-|5.|128 devices must be connected at a same time|
+|1.|budget must be around 200000 INR for original and INR 3,500 for prototype|
+|2.|prototype is to be  completed  within 4 months|
+|3.|total power consumption Should  1.0200amps|
+|4.|power usage of Arduino mega 2560 should be  200mA|
+|5.|atleast 5 devices must be connected at a same time|
 
 
 
 2.4.1 problem Definition version B
 ----------------------------------------------
+These are the Constrains of the following prototype. The budget of  must be around 200000 INR for original system  and INR 3,500 for prototype. The prototype should be within 4 months. The total power consumption Should  1.0200amps.power usage of Arduino mega 2560 should be  200mA atleast 5 devices must be connected at a same time.
 
 2.5 identifying Functions
 -------------------------
 |SL.NO| Functions|
 |-----|----------|
-|1.|The door is open and close, the Owner advises|
-|2.|The door should work day and night|
-
+|1.|The door's reponse time is quick within 1 microsecond |
+|2.|The system is  durable|
+|3.|The 
 2.5.1 problem Definition version C
 --------------------------------------
 
